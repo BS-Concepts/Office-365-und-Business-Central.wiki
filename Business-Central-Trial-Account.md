@@ -6,16 +6,15 @@ Informationen zur Testversion:
 
 * Die Testversion enthält die CRONUS DE mit reduzierten Beispieldaten
 * Zusätzlich wird der Mandant "My Company" angelegt
-
 * * Mit Einrichtungsdaten der CRONUS DE
-** Mit SKR03 Kontenplan
-** Mit Vorlage zur Stammdatenanlage
-** Mit Benutzererfahrung "Essential"
-** Ohne Stammdaten (Debitoren, Kreditoren, Artikel, Ressourcen)
-**Ohne Bewegungsdaten (Buch.-Blattzeilen, Gebuchte Belege, Posten)
+* * Mit SKR03 Kontenplan
+* * Mit Vorlage zur Stammdatenanlage
+* * Mit Benutzererfahrung "Essential"
+* * Ohne Stammdaten (Debitoren, Kreditoren, Artikel, Ressourcen)
+* * Ohne Bewegungsdaten (Buch.-Blattzeilen, Gebuchte Belege, Posten)
 * Benutzererfahrung in den **Firmendaten** immer auf "Premium" ändern.
 * Unterstützes Setup in CRONUS DE
-** E-Mail einrichten (Office 365)
+* * E-Mail einrichten (Office 365)
 
 
 Die Testversion läuft 30 Tage. Was geschieht nach dieser Zeit ?
