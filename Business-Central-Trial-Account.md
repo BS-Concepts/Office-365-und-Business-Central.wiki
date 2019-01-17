@@ -5,7 +5,8 @@ Nach Abschluss der Kontoerstellung und Einrichtung von Business Central kann mit
 Informationen zur Testversion:
 
 * Die Testversion enthält die CRONUS DE mit reduzierten Beispieldaten
-* Zusätzlich wird der Mandant "My Company" angelegt * Mit Einrichtungsdaten der CRONUS DE
+* Zusätzlich wird der Mandant "My Company" angelegt
+** Mit Einrichtungsdaten der CRONUS DE
 * * Mit SKR03 Kontenplan
 * * Mit Vorlage zur Stammdatenanlage
 * * Mit Benutzererfahrung "Essential"
