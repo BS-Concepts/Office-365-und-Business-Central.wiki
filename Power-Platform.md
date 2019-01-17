@@ -13,3 +13,7 @@ Zur Microsoft Power Platform gehören die drei Elemente Power BI, Flow und Power
 ## PowerApps
 
 "Anwendungen in wenigen Stunden statt in Monaten entwickeln, die Excel-ähnliche Ausdrücke nutzen, um Logik zu implementieren, und die online unter iOS oder auf Android-Geräten ausgeführt werden können.
+
+
+###
+Power Platform lässt sich auch auf Mobilgeräten nutzen, einfach herunterladen und mit dem Konto anmelden
