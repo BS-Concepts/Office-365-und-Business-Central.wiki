@@ -6,7 +6,7 @@ Informationen zur Testversion:
 
 * Die Testversion enthält die CRONUS DE mit reduzierten Beispieldaten
 * Zusätzlich wird der Mandant "My Company" angelegt
-*t * Mit Einrichtungsdaten der CRONUS DE
+* * Mit Einrichtungsdaten der CRONUS DE
 * * Mit SKR03 Kontenplan
 * * Mit Vorlage zur Stammdatenanlage
 * * Mit Benutzererfahrung "Essential"
