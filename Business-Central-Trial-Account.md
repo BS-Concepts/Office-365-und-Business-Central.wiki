@@ -1,0 +1,1 @@
+Das Business Central Demokonto kann auf [dieser Seite](https://trials.dynamics.com/Dynamics365/Signup/BusinessCentral) erstellt werden.
