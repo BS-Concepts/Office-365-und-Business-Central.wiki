@@ -12,3 +12,4 @@ Dient zur Navigation im Admin Center
 
 Von links nach rechts:
  Hinweise, Einstellungen, Hilfe, Mein Account
+
