@@ -18,7 +18,9 @@ Beispiel eines Workflow zur Benachrichtigung des Benutzers, wenn ein Kreditor in
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Flow/Flow_Beispiel_8.PNG)
 * Mit "Ich führe die Triggeraktion durch" den Workflow testen
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Flow/Flow_Beispiel_9.PNG)
+![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Flow/Flow_Beispiel_9-1.PNG)
 * In Business Central die Triggeraktion ausführen (Kreditorname ändern)
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Flow/Flow_Beispiel_10.PNG)
 * Zurück nach Flow wechseln, Ausführung kontrollieren und Maileingang prüfen
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Flow/Flow_Beispiel_11.PNG)
+![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Flow/Flow_Beispiel_11-1.PNG)
