@@ -8,13 +8,16 @@ In der Cloud gibt es eine bessere Einbettung von Power BI in Business Central.
 -Die Power BI-Berichte werden beim Anmelden automatische bereitgestellt und ausgewählt.  
 -Sobald sie in Business Central sichtbar sind, können die Benutzer über eine neue Seite in Business Central Änderungen an ihren Power BI-Berichten vornehmen.  
 -Dort werden alle Steuerelemente von Power BI angezeigt, die sie zum Ändern der Berichte verwenden können.
-![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/PowerBI/PB_3.PNG)
+
+
+Power BI Bericht im Rollencenter und Bearbeitungsoption
 
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/PowerBI/PB_1.PNG)
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/PowerBI/PB_2.PNG)
+![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/PowerBI/PB_3.PNG)
+
 Übersicht über die automatisch hinzugefügten Berichten
 
-
-
-
+![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/PowerBI/PB_4.PNG)
+![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/PowerBI/PB_5.PNG)
  
