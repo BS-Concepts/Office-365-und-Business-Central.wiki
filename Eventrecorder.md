@@ -6,7 +6,7 @@ Aufzeichnung starten und in einer zweiten Session die Applikationsschritte durch
 
 ***
 Beispiel:
- - Aufrufen der Kreditorenliste  
+ Aufrufen der Kreditorenliste  
 Der Eventrecoder gibt an, dass 29 Events aufgenommen wurden.
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Eventrecorder/ER_1.png)
 
