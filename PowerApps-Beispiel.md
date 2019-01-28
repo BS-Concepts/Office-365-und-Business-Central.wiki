@@ -4,7 +4,7 @@ Ein Beispiel für eine PowerApp, welche Zugriff auf die Artikel in Business Cent
 * PowerApps im Office Portal starten
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/PowerApps/PowerApps_Beispiel_1.PNG)
 * Eine neue Canvas App ohne Vorlage erstellen
-![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/PowerApps/PowerApps_Beispiel_2.PNG)
+![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/PowerApps/PowerApps_Beispiel2.PNG)
 * Über Datei Neu Von ihren Daten ausgehen Pfeil nach rechts
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/PowerApps/PowerApps_Beispiel_3.PNG)
 * Business Central Verbindung auswählen
