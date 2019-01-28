@@ -25,3 +25,5 @@ Formulare bearbeiten:
 -Die Liste der Felder kann nun nach Treffern durchsucht werden  
 -Tree-View zur Darstellung der Hierarchie von Feldern (zeigt auch ausgeblendete Felder)  
 -moderneres Layout
+***
+Ein Wechsel vom neuen zum klassischen Designer ist durch ein Klick auf die entsprechende Schaltfläche möglich.
