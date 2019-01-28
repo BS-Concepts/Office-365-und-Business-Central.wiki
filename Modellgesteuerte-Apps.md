@@ -1,4 +1,4 @@
-Der Designer für die Modellbasierten Apps wird überarbeitet und moderne gestaltet:
+Der Designer für die Modellgesteuerte Apps wird überarbeitet und moderne gestaltet:
 
 Es ist jetzt möglich Canvas Apps einzubinden um das Layout bestimmter Element einfacher festlegen zu können oder um Zugang zu den Datenquellen von Canvas-Apps zu erhalten.
 
