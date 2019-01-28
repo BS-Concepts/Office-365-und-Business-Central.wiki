@@ -3,10 +3,10 @@ Der Designer für die Modellbasierten Apps wird überarbeitet und moderne gestal
 Es ist jetzt möglich Canvas Apps einzubinden um das Layout bestimmter Element einfacher festlegen zu können oder um Zugang zu den Datenquellen von Canvas-Apps zu erhalten.
 
 Ansichten bearbeiten:  
-alt  
+`alt`  
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/ViewDsigner_alt.PNG)
-neu  
-https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/ViewDsigner_neu.PNG
+`neu`  
+![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/ViewDsigner_neu.PNG)
 
 -Es gab keine Vorschau der aktuellen Ansicht mit den Daten  
 -Spalten können jetzt per "Drag and Drop" angeordnet werden  
@@ -15,7 +15,7 @@ https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilde
 -Die Oberfläche wurde modernisiert
 
 Formulare bearbeiten:  
-alt  
+`alt`  
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/FormDesigner_alt.PNG)
-neu  
+`neu`  
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/FormDesigner_neu.PNG)
