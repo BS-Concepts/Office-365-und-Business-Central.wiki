@@ -5,7 +5,7 @@ wird über "Ereignis-Aufzeichnung" aufgerufen.
 Aufzeichnung starten und in einer zweiten Session die Applikationsschritte durchführen. Nach dem Beenden der Aufzeichnung werden die gesammelten Daten ausgegeben.
 
 ***
-*Beispiel:*
+**Beispiel:**
  Aufrufen der Kreditorenliste  
 
 Der Eventrecoder gibt an, dass 29 Events aufgenommen wurden.
