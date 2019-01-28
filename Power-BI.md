@@ -1,3 +1,9 @@
+# Power BI:
+
+- In der Testumgebung
+
+- Allgemein
+
 Um Power BI nutzen zu können muss man sich im Office Portal anmelden und Power BI starten.
 Die Anmeldung in Power BI erfolgt automatisch.
 Es dauert etwas bis die Power BI Berichte bereitgestellt sind.
