@@ -19,4 +19,5 @@ Wenn PowerApps aufgrufen wird, sieht die Seite so aus.
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/PowerApps/PowerApps_Start.PNG)
 Hier hat man nun die Auswahl eine Canvas-App oder eine Modellgesteuerte App zu erstellen.
 
-[Beispiel](https://github.com/BS-Concepts/Office-365-und-Business-Central/wiki/PowerApps-Beispiel) einer Canvas-App
+[Beispiel](https://github.com/BS-Concepts/Office-365-und-Business-Central/wiki/PowerApps-Beispiel) einer Canvas-App  
+[Informationen](https://github.com/BS-Concepts/Office-365-und-Business-Central/wiki/Modellgesteuerte-Apps) zu modellgesteuerten Apps.
