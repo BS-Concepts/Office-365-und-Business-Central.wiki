@@ -4,6 +4,8 @@
 
 - Allgemein
 
+
+## In der Testumgebung
 Um Power BI nutzen zu können muss man sich im Office Portal anmelden und Power BI starten.
 Die Anmeldung in Power BI erfolgt automatisch.
 Es dauert etwas bis die Power BI Berichte bereitgestellt sind.
@@ -27,3 +29,6 @@ Power BI Bericht im Rollencenter und Bearbeitungsoption
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/PowerBI/PB_4.PNG)
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/PowerBI/PB_5.PNG)
  
+## Allgemein
+Power BI ermöglicht es Unternehmensdaten mit Hilfe von Grafiken visuell darzustellen.
+[Video](https://www.youtube.com/watch?v=OuzLyCaf0kY) zu Power BI in der On Premise Variante von Business Central (keine Testumgebung)
