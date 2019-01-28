@@ -19,3 +19,9 @@ Formulare bearbeiten:
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/FormDesigner_alt.PNG)
 `neu`  
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/FormDesigner_neu.PNG)
+
+-Es gibt jetzt eine WYSIWYG (what you see is what you get) Vorschau des Formulares  
+-Es ist möglich das Verhalten des Formulares bei unterschiedlichen Geräten (Phone, Tablet, PC) zu testen  
+-Die Liste der Felder kann nun nach Treffern durchsucht werden  
+-Tree-View zur Darstellung der Hierarchie von Feldern (zeigt auch ausgeblendete Felder)  
+-moderneres Layout
