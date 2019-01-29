@@ -1,6 +1,7 @@
 Änderungen an der Artikelkarte:
 - Lagerbestand
 - Seriennummer / Chargennummer
+- neue Artikelart "Kein Bestand"
 
 ***
 ### Lagerbestand
@@ -9,3 +10,9 @@ Das Feld Lagerbestand auf der Artikelkarte enthält jetzt einen **AssistEdit** z
 
 ### Seriennummer / Chargennummer
 Die Felder Seriennummer und Chargennummer wurden vom Typ **Code20** auf **Code50** erweitert.
+
+
+### Neue Artikelart "Kein Bestand"
+
+**"Kein Bestand"** 
+- Eine physikalische Einheit - keine Nachverfolgung von Lagermengen du Werten. Es werden nur ausgewählte Geschäftsarten und Funktionen unterstützt.
