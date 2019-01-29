@@ -19,7 +19,7 @@ Der manuelle Abruf aus dem Beleg steht wie bisher zur Verfügung.
 
 
 
-
+***
 
 
 Die Funktion in den Wiederkehrenden Einkaufszeilen gilt entsprechend.
