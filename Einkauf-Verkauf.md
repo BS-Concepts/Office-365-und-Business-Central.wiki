@@ -1,0 +1,1 @@
+Die Felder **Auftragsnr.** und **Auftragszeilennr.** wurden in den Tabellen **Verkaufsrechnungszeile** und **Verkaufsgutschriftszeile** geändert.
