@@ -1,0 +1,2 @@
+Die Einstellung **Verfügbarkeitsber.-Periode** in den Firmendaten ist für die grundlegende Verfügbarkeitsprüfung nicht mehr erforderlich. Wenn keine Verfügbarkeitsber.-Periode angegeben ist werden nun alle zukünftigen Wareneingänge berücksichtigt.
+Das Feld **Frühestes Wareneingangsdatum** in der Verfügbarkeitsprüfung wird jetzt immer berechnet, wenn voraussichtliche Bestände existieren. 
