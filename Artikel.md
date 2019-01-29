@@ -2,6 +2,7 @@
 - Lagerbestand
 - Seriennummer / Chargennummer
 - neue Artikelart "Kein Bestand"
+- Artikel sperren
 
 ***
 ### Lagerbestand
@@ -14,5 +15,19 @@ Die Felder Seriennummer und Chargennummer wurden vom Typ **Code20** auf **Code50
 
 ### Neue Artikelart "Kein Bestand"
 
-**"Kein Bestand"** 
+**Kein Bestand** 
 - Eine physikalische Einheit - keine Nachverfolgung von Lagermengen du Werten. Es werden nur ausgewählte Geschäftsarten und Funktionen unterstützt.
+
+- Bei Auswahl von **Kein Bestand**und **Service** wird Lagerbestandsregister auf der Artikelkarte ausgeblendet.
+- Die Lagerabgangsmethode kann nur FIFO sein
+- Im Ein- und Verkauf darf kein Lagerort angegeben werden
+- Der Einstandspreis wird immer reguliert
+- Die Funktion **Lager regulieren** ist deaktiviert
+
+### Artikel sperren
+
+Artikel können für den Ein- und/oder Verkauf gesperrt werden.
+Hierfür wurden neue Felder in den Artikelregistern **Preise und Verkauf** und **Beschaffung** angelegt.
+Diese Artikel können dann im entsprechenden Vorgang weder erfasst noch gebucht werden.
+
+Gesperrte Artikel werden in den Artikelübersichten zu den jeweiligen Aktionen ausgeblendet.
