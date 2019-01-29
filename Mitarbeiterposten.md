@@ -3,6 +3,7 @@ Für die Mitarbeiterposten wurden zwei neue Funktionen erstellt.
 - Transaktion stornieren
 - Zahlung erstellen
 
+***
 
 1) Transaktion stornieren  
 **Transaktion stornieren** storniert die Posten einer Transaktion, dies ist nur für offene Posten möglich
