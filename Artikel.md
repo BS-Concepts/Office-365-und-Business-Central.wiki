@@ -5,7 +5,7 @@
 ***
 ### Lagerbestand
 Das Feld Lagerbestand auf der Artikelkarte enthält jetzt einen **AssistEdit** zur Anpassung des Lagerbestandes **und** eine DrillDown-Funktion um die Artikelposten anzuzeigen.
-[](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Lagerbestand.PNG)
+![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Lagerbestand.PNG)
 
 ### Seriennummer / Chargennummer
 Die Felder Seriennummer und Chargennummer wurden vom Typ **Code20** auf **Code50** erweitert.
