@@ -13,7 +13,9 @@ In den neuen Feldern stehen folgende Optionen zur Verfügung:
 
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Verkaufszeilen_1.PNG)
 
-Bei der Neuanlage eines Beleges erscheint eine Benachrichtigung, wenn für den Debitor mindestens eine Wiederkehrende Verkaufszeile mit der Einfügeoption **Automatisch** oder **Immer bestätigen** hinterlegt ist
+Bei der Neuanlage eines Beleges erscheint eine Benachrichtigung, wenn für den Debitor mindestens eine Wiederkehrende Verkaufszeile mit der Einfügeoption **Automatisch** oder **Immer bestätigen** hinterlegt ist.
+
+![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Verkaufszeilen_2.PNG)
 
 Wenn für die jeweilige Belegart nur eine **Wiederkehrende Verkaufszeile** mit der Option **Automatisch** hinterlegt ist, überträgt **Wiederkehrende Zeilen abrufen** diese automatisch. Gibt es für die jeweilige Belegart aber weitere Zeilen die mit **Automatisch** oder **Immer bestätigen** gekennzeichnet sind, so öffnet sich die Liste der **Wiederkehrenden Verkaufszeilen** zur Auswahl und Übernahme in den Beleg.
 
