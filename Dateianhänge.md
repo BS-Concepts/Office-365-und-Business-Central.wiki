@@ -9,6 +9,7 @@ Die hierfür zuständigen Felder sind.
 - **Übertragung en Eink. Transaktionen** bei Kreditoren und Artikeln
 
 
+
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Dateianhänge_2.PNG)  
 
 
