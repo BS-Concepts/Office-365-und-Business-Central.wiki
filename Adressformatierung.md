@@ -9,5 +9,5 @@ Die Beschriftung des Feldes **Bundesregion** im Adressbereich von Ansichten und 
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Adressformatierung_3.PNG)
 
 Die Option "Benutzerdefiniertes Adressformat" ermöglicht die individuelle Zusammenstellung des Adressformats für einen Ländercode.
-![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Adressformatierung_2.PNG)
+![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Adressformatierung_2.PNG)  
 Die Feld-ID ="0" ermöglicht eine freie Reihenfolge von **Post Code**, **City** und **County** in einer Adresszeile
