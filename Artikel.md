@@ -29,5 +29,6 @@ Die Felder Seriennummer und Chargennummer wurden vom Typ **Code20** auf **Code50
 Artikel können für den Ein- und/oder Verkauf gesperrt werden.
 Hierfür wurden neue Felder in den Artikelregistern **Preise und Verkauf** und **Beschaffung** angelegt.
 Diese Artikel können dann im entsprechenden Vorgang weder erfasst noch gebucht werden.
-
+![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Artikelsperren_1.PNG)
+![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Artikelsperren_2.PNG)  
 Gesperrte Artikel werden in den Artikelübersichten zu den jeweiligen Aktionen ausgeblendet.
