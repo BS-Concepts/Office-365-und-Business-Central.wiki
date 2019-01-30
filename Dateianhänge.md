@@ -9,7 +9,8 @@ Die hierfür zuständigen Felder sind.
 - **Übertragung en Eink. Transaktionen** bei Kreditoren und Artikeln
 
 
-![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Dateianhänge_2.PNG)
+![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Dateianhänge_2.PNG)  
+
 
 
 Die Dateianhänge der Belege werden in die gebuchten Belege übertragen, aber nicht in archivierte Belege
