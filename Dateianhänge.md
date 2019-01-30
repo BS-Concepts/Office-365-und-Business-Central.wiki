@@ -15,3 +15,5 @@ Die hierfür zuständigen Felder sind.
 
 
 Die Dateianhänge der Belege werden in die gebuchten Belege übertragen, aber nicht in archivierte Belege
+***
+Die Anhänge werden als Mediaset gespeichert und sind in Tabelle 1173 **Document Attachment** aufgelistet.
