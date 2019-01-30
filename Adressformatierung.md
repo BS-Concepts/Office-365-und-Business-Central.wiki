@@ -3,7 +3,7 @@
 
 Es gibt eine zusätzliche Option im Feld **Adressformat**  
 "Ort+Bundesregion+PLZ-Code"  
-![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Adressformatierung_1.PNG)
+![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Adressformatierung_1.PNG)  
 Die Sichtbarkeit des Feldes **Bundesregion** ändert sich je nach Adressformat des entsprechenden Länder-/Regionscodes.  
 Die Beschriftung des Feldes **Bundesregion** im Adressbereich von Ansichten und Berichten kann nach Bedarf auf Bundesland/region/Provinz/Kanton etc. angepasst werden.
 ![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Adressformatierung_3.PNG)
