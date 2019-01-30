@@ -11,6 +11,7 @@ Die Erweiterung wird in den Dienstverbindungen mit **Einrichtung der Vorhersage 
 Bevor die Vorhersage verwendet werden kann muss zunächst das Standardmodell mit **Ausgewähltes Modell bewerten** bewertet werden. Über die Benachrichtigung kann die Aufgabenwarteschlange aktiviert werden.
 Sobald die Erweiterung aktiviert ist, wird im Geschäftsführer-Rollencenter die Kachel **Voraussichtlich verspätete Zahlungen** verfügbar.
 Die Kachel (Aktivitäten) zeigt die Anzahl der Zahlungen, die voraussichtlich verspätet sind und zeigt das Fenster Debitorenposten mit den gebuchten Rechnunge.
+![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Vorhersage_2.PNG)
 
 Es werden die folgenden drei Felder berechnet:
 - **Vorhersage** gibt an, ob die Zahlung für die Rechnung voraussichtlich verspätet oder pünktlich sein wird.
