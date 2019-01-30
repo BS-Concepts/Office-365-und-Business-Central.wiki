@@ -6,7 +6,7 @@ Aufgrund dieser Vorhersage kann nun zum Beispiel in Verkaufsbelegen eine Vorausz
 Die Erweiterung ist kostenlos und enthält ein Azure Abonnement mit 30 Minuten Rechenzeit pro Monat.
 
 Die Erweiterung wird in den Dienstverbindungen mit **Einrichtung der Vorhersage verspäteter Zahlungen** aktiviert
-
+![](https://github.com/BS-Concepts/Office-365-und-Business-Central/blob/master/Bilder/Vorhersage_1.PNG)
 ### Nutzung
 Bevor die Vorhersage verwendet werden kann muss zunächst das Standardmodell mit **Ausgewähltes Modell bewerten** bewertet werden. Über die Benachrichtigung kann die Aufgabenwarteschlange aktiviert werden.
 Sobald die Erweiterung aktiviert ist, wird im Geschäftsführer-Rollencenter die Kachel **Voraussichtlich verspätete Zahlungen** verfügbar.
