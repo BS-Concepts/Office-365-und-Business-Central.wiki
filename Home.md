@@ -5,7 +5,7 @@ Inhalt des Wikis:
 Neuigkeiten in Business Central  
 --Adressformatierung  
 --Anlagenbuchhaltung  
---Artikel 
+--Artikel  
 --Buchhaltungsperioden  
 --Buchungsverhalten
 --Dateianhänge  
@@ -24,6 +24,7 @@ Neuigkeiten in Business Central
 --Wiederkehrende Verk. Eink. Zeilen  
 --Währungen  
 --Vereinfachter Bezahlvorgang  
+
 Testumgebung und Einrichtung  
 --Bereitstellungsoptionen  
 --Systeminformationen  
@@ -36,6 +37,7 @@ Testumgebung und Einrichtung
 --Office 365  
 --Office 365 Portal  
 --Sandbox Umgebung  
+
 Power Platform  
 --Microsoft Flow  
 ----Microsoft Flow Beispiel  
