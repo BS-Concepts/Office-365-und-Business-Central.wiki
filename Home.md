@@ -3,7 +3,7 @@ Welcome to the Office-365-und-Business-Central wiki!
 Inhalt des Wikis:
 
 Neuigkeiten in Business Central  
---[Adressformatierung[(https://github.com/BS-Concepts/Office-365-und-Business-Central/wiki/Adressformatierung)  
+--[Adressformatierung](https://github.com/BS-Concepts/Office-365-und-Business-Central/wiki/Adressformatierung)  
 --[Anlagenbuchhaltung](https://github.com/BS-Concepts/Office-365-und-Business-Central/wiki/Anlagenbuchhaltung)  
 --[Artikel](https://github.com/BS-Concepts/Office-365-und-Business-Central/wiki/Artikel)  
 --Buchhaltungsperioden  
